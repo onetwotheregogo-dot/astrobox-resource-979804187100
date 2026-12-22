@@ -1,0 +1,48 @@
+{
+  "item": {
+    "id": "979804187100",
+    "restype": "watchface",
+    "name": "精确时图",
+    "description": "AppleWatch的精确时图，感觉切换动画有点卡，新人见谅",
+    "preview": [
+      "media/精准时图-四角与三态.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "bandbbs_5271996",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.4",
+      "file_name": "downloads/Exactograph_Flow_band10.face",
+      "versionCode": 4
+    },
+    "xmb10nfc": {
+      "version": "0.0.4",
+      "file_name": "downloads/Exactograph_Flow_band10.face",
+      "versionCode": 4
+    },
+    "xmb10p": {
+      "version": "0.0.4",
+      "file_name": "downloads/Exactograph_Flow_band10.face",
+      "versionCode": 4
+    },
+    "xmb11": {
+      "version": "0.0.4",
+      "file_name": "downloads/Exactograph_Flow_band10.face",
+      "versionCode": 4
+    },
+    "xmb11nfc": {
+      "version": "0.0.4",
+      "file_name": "downloads/Exactograph_Flow_band10.face",
+      "versionCode": 4
+    }
+  },
+  "ext": {}
+}
