@@ -30,9 +30,9 @@
       "versionCode": 4
     },
     "xmb10p": {
-      "version": "0.0.4",
-      "file_name": "downloads/Exactograph_Flow_band10.face",
-      "versionCode": 4
+      "version": "0.0.5",
+      "file_name": "downloads/Exactograph_Flow_Band10Pro.face",
+      "versionCode": 5
     },
     "xmb11": {
       "version": "0.0.4",
@@ -42,6 +42,11 @@
     "xmb11nfc": {
       "version": "0.0.4",
       "file_name": "downloads/Exactograph_Flow_band10.face",
+      "versionCode": 4
+    },
+    "xmb9p": {
+      "version": "0.0.4",
+      "file_name": "downloads/Exactograph_Flow_Band9Pro.face",
       "versionCode": 4
     }
   },
